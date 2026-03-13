@@ -11,13 +11,13 @@ This project is extended from the [Aegis](https://github.com/HSG88/Aegis) codeba
 1. **Install dependencies**  
 - Install [Node.js](https://nodejs.org/en/)
 - Install [Circom 2](https://docs.circom.io/getting-started/installation/)
-```bash
-npm install
-```
+   ```bash
+   npm install
+   ```
 
 2. **Build zk-SNARK artifacts**  
-   ```
-   bash npm run build:circuits
+   ```bash
+   npm run build:circuits
    ```
    > If the `powersOfTau28_hez_final_20.ptau` download fails, manually download it from [this link](https://www.npmjs.com/package/@pcd/snarkjs?activeTab=readme) and place it in the `build/` directory.
 
@@ -27,7 +27,7 @@ npm install
    ```
    
 The test file test/1_PAEA.test.js covers:
- - Deposit of ERC-721, ERC-1155, and ETH.
+ - Deposit and withdraw of ERC-721, ERC-1155, and ETH.
  - Private swaps between different asset types.
  - Batch payments (splitting a note into multiple outputs).
  - Withdrawals to external addresses.
@@ -49,7 +49,7 @@ The test file test/1_PAEA.test.js covers:
 
 ## Remarks
 
-- The circuits use Poseidon hash; the Solidity libraries are auto-generated during testing.
+- The circuits use Poseidon hash.
 - For production, a trusted setup ceremony must replace the dummy setup.
 - The `sort` public input distinguishes asset classes (e.g., ETH = 0, ERC-721 = token UID).
 - Dummy notes (`value = 0`) skip Merkle proof verification.
