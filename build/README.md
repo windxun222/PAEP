@@ -1,0 +1,1 @@
+Try running 0_Setup.test.js, the built artifacts for the circuits will be included in this folder.
