@@ -11,13 +11,13 @@ This project is extended from the [Aegis](https://github.com/HSG88/Aegis) codeba
 1. **Install dependencies**  
 - Install [Node.js](https://nodejs.org/en/)
 - Install [Circom 2](https://docs.circom.io/getting-started/installation/)
--   ```bash
-   npm install
-   ```
+```bash
+npm install
+```
 
 2. **Build zk-SNARK artifacts**  
-   ```bash
-   npm run build:circuits
+   ```
+   bash npm run build:circuits
    ```
    > If the `powersOfTau28_hez_final_20.ptau` download fails, manually download it from [this link](https://www.npmjs.com/package/@pcd/snarkjs?activeTab=readme) and place it in the `build/` directory.
 
